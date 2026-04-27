@@ -395,7 +395,7 @@ router.get('/health', (req, res) => {
 });
 
 // Simple development authentication endpoints (non-Firebase)
-router.post('/auth/register', async (req, res) => {
+router.post('/register', async (req, res) => {
   try {
     const { email, password, name, phone } = req.body;
     
@@ -479,7 +479,7 @@ router.post('/auth/register', async (req, res) => {
   }
 });
 
-router.post('/auth/login', async (req, res) => {
+router.post('/login', async (req, res) => {
   try {
     const { email, password } = req.body;
     
